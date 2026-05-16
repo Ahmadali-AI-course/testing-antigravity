@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FESS | Student Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            padding-top: 120px;
+            padding-bottom: 3rem;
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            text-align: center;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            padding: 3rem 0;
+        }
+        .gallery-item {
+            position: relative;
+            width: 100%;
+            padding-top: 100%; /* 1:1 Aspect Ratio */
+            background: linear-gradient(135deg, var(--primary-color), var(--highlight-color));
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: var(--shadow-hover);
+        }
+        .gallery-item::after {
+            content: 'Gallery Image Placeholder';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: rgba(255, 255, 255, 0.7);
+            font-weight: 600;
+            text-align: center;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <div class="logo">FESS</div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="academics.html">Academics</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="admissions.html">Admissions</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Student Gallery</h1>
+            <p>Glimpses of life and learning at FESS.</p>
+        </div>
+    </div>
+
+    <section class="bg-light">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in"></div>
+                <div class="gallery-item fade-in"></div>
+                <div class="gallery-item fade-in"></div>
+                <div class="gallery-item fade-in"></div>
+                <div class="gallery-item fade-in"></div>
+                <div class="gallery-item fade-in"></div>
+                <div class="gallery-item fade-in"></div>
+                <div class="gallery-item fade-in"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section"><h3>FESS</h3><p>Nurturing tomorrow's leaders today.</p></div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="gallery.html">Student Gallery</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 FESS. All rights reserved.</p></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

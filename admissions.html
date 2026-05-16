@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FESS | Admissions</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header {
+            padding-top: 120px;
+            padding-bottom: 3rem;
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            text-align: center;
+        }
+        .admissions-content {
+            padding: 4rem 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+        .step-card {
+            background: var(--secondary-color);
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            border-left: 4px solid var(--primary-color);
+        }
+        @media(max-width: 768px) {
+            .admissions-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <div class="logo">FESS</div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="academics.html">Academics</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="admissions.html" class="active">Admissions</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Admissions</h1>
+            <p>Join the FESS Family</p>
+        </div>
+    </div>
+
+    <section class="bg-light">
+        <div class="container admissions-content">
+            <div class="fade-in">
+                <h2>Admission Process</h2>
+                <div class="step-card">
+                    <h3>1. Inquiry & Application</h3>
+                    <p>Obtain an application form from our campus or download it online. Submit the completed form with necessary documents.</p>
+                </div>
+                <div class="step-card">
+                    <h3>2. Assessment</h3>
+                    <p>Depending on the grade level (e.g., Primary to Matric), students may undergo a brief academic assessment.</p>
+                </div>
+                <div class="step-card">
+                    <h3>3. Interview & Enrollment</h3>
+                    <p>A meeting with the parents and student, followed by the final enrollment and fee submission.</p>
+                </div>
+            </div>
+            <div class="fade-in">
+                <h2>Required Documents</h2>
+                <ul style="list-style-type: disc; margin-left: 1.5rem; line-height: 2;">
+                    <li>Completed Application Form</li>
+                    <li>Birth Certificate or B-Form</li>
+                    <li>Previous Academic Records (if applicable)</li>
+                    <li>4 Passport Sized Photographs</li>
+                    <li>School Leaving Certificate</li>
+                </ul>
+                <div style="margin-top: 2rem;">
+                    <a href="contact.html" class="btn">Contact Admissions Office</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section"><h3>FESS</h3><p>Nurturing tomorrow's leaders today.</p></div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="gallery.html">Student Gallery</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 FESS. All rights reserved.</p></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
